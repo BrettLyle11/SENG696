@@ -1,0 +1,5 @@
+# Keep the scripts runnable on every system, whatever the git settings of the machine.
+*.cmd -text
+*.sh  text eol=lf
+mvnw  text eol=lf
+*.pdf binary

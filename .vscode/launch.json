@@ -1,0 +1,20 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Play the game",
+            "request": "launch",
+            "mainClass": "diplomacy.Main",
+            "cwd": "${workspaceFolder}"
+        },
+        {
+            "type": "java",
+            "name": "Play the game with the JADE console",
+            "request": "launch",
+            "mainClass": "diplomacy.Main",
+            "args": "--jade-gui",
+            "cwd": "${workspaceFolder}"
+        }
+    ]
+}

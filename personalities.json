@@ -1,0 +1,10 @@
+{
+  "Diplomat":    { "aggression": 0.3,  "loyalty": 0.9,  "acceptThreshold": 0.15, "riskTolerance": 0.3  },
+  "Warmonger":   { "aggression": 0.9,  "loyalty": 0.35, "acceptThreshold": 0.5,  "riskTolerance": 0.8  },
+  "Opportunist": { "aggression": 0.6,  "loyalty": 0.2,  "acceptThreshold": 0.2,  "riskTolerance": 0.6  },
+  "Guardian":    { "aggression": 0.15, "loyalty": 0.8,  "acceptThreshold": 0.15, "riskTolerance": 0.1  },
+  "Loyalist":    { "aggression": 0.5,  "loyalty": 0.98, "acceptThreshold": 0.25, "riskTolerance": 0.4  },
+  "Gambler":     { "aggression": 0.7,  "loyalty": 0.5,  "acceptThreshold": 0.3,  "riskTolerance": 0.95 },
+  "Strategist":  { "aggression": 0.5,  "loyalty": 0.65, "acceptThreshold": 0.25, "riskTolerance": 0.5  },
+  "Schemer":     { "aggression": 0.6,  "loyalty": 0.05, "acceptThreshold": 0.15, "riskTolerance": 0.6  }
+}

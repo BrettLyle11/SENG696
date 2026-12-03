@@ -1,0 +1,16 @@
+# Build output
+target/
+
+# Game logs written by the Logger agent, one JSON file per game
+logs/
+
+# JADE leaves these behind when a platform starts
+APDescription.txt
+MTPs-Main-Container.txt
+
+# IDE files
+.idea/
+*.iml
+.classpath
+.project
+.settings/
